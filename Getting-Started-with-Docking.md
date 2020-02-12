@@ -203,5 +203,5 @@ There are basically two types of DockableContainers :
 * TabbedDockableContainer is a container that behaves like a JTabbedPane, displaying
   many Dockables on tabs, with always one Dockable selected and visible, on top of the others.
   
-Next : Lesson 2 - Customizing the desktop layout, display and docking behaviour
+Next : Lesson 2 - [Customizing the desktop layout, display and docking behaviour](Customizing-the-Layout)
 
