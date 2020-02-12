@@ -1,7 +1,7 @@
 1. [Getting started](Getting-Started)
 2. [Customizing the layout](Customizing-the-Layout)
 3. [Events](Events)
-4. Workspaces
+4. [Workspaces](Workspaces)
 5. [Extending VLDocking](Extending-the-Framework)
 6. Tips & Tricks
 7. Heavyweight components
