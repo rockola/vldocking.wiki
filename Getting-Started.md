@@ -20,63 +20,74 @@ We will start writing down our Application components (the "GUI blocks"), then w
 ### The TextEditor component
 This component is a JPanel containing a JScrollPane, containing a JTextArea. We start with a JPanel to be able to add other components inside later (a toolbar, for example).
 
-`class MyTextEditor extends JPanel { `
-  `JTextArea textArea = new JTextArea("A Text Area"); `
-  `public MyTextEditor() { `
-    `setLayout(new BorderLayout()); `
-    `JScrollPane jsp = new JScrollPane(textArea);`
-    `jsp.setPreferredSize(new Dimension(300, 400)); `
-    `add(jsp, BorderLayout.CENTER); `
-  `} `
-`}`
+```
+class MyTextEditor extends JPanel { 
+  JTextArea textArea = new JTextArea("A Text Area");
+  
+  public MyTextEditor() {
+    setLayout(new BorderLayout());
+    JScrollPane jsp = new JScrollPane(textArea);
+    jsp.setPreferredSize(new Dimension(300, 400));
+    add(jsp, BorderLayout.CENTER);
+  }
+}
+```
 
 ### The JTree component
 This component is a simple JTree, and like for TextEditor, we will start with a JPanel containing a JScrollPane, containing the JTree, for extension purposes.
 
-`class MyTree extends JPanel {`
-  `JTree tree = new JTree(); `
-  `public MyTree() { `
-    `setLayout(new BorderLayout()); `
-    `JScrollPane jsp = new JScrollPane(tree); `
-    `jsp.setPreferredSize(new Dimension(200, 200)); `
-    `add(jsp, BorderLayout.CENTER); `
-  `} `
-`}`
+```
+class MyTree extends JPanel {
+  JTree tree = new JTree();
+  
+  public MyTree() {
+    setLayout(new BorderLayout());
+    JScrollPane jsp = new JScrollPane(tree);
+    jsp.setPreferredSize(new Dimension(200, 200));
+    add(jsp, BorderLayout.CENTER); `
+  } 
+}
+```
 
 ### The Grid of Buttons component
 This component simulates a palette window, or any command component used to modify, say, the TextEditor contents.
 
-`class MyGridOfButtons extends JPanel { `
-  `public MyGridOfButtons() { `
-    `setLayout(new FlowLayout(FlowLayout.TRAILING, 3, 3)); `
-    `for (int i = 0; i < 3; i++) { `
-      `for (int j = 0; j < 3; j++) { `
-        `add(new JButton("btn" + (i * 3 + j)));`
-      `} `
-    `} `
-    `setPreferredSize(new Dimension(200,300)); `
-  `} `
-`}`
-
+```
+class MyGridOfButtons extends JPanel {
+  public MyGridOfButtons() {
+    setLayout(new FlowLayout(FlowLayout.TRAILING, 3, 3));
+    for (int i = 0; i < 3; i++) {
+      for (int j = 0; j < 3; j++) {
+        add(new JButton("btn" + (i * 3 + j)));
+      }
+    }
+    setPreferredSize(new Dimension(200,300)); 
+  }
+}
+```
 
 ### The Table component
 This component is a JPanel containing a JScrollPane, containing a JTable.
 
-`class MyJTable extends JPanel { `
-  `JTable table = new JTable(); `
-  `public MyJTable() { `
-    `setLayout(new BorderLayout()); `
-    `table.setModel(new DefaultTableModel(5, 5)); `
-    `JScrollPane jsp = new JScrollPane(table); `
-    `jsp.setPreferredSize(new Dimension(200, 200)); `
-    `add(jsp, BorderLayout.CENTER); `
-  `}`
-`}`
+```
+class MyJTable extends JPanel {
+  JTable table = new JTable();
+  
+  public MyJTable() {
+    setLayout(new BorderLayout());
+    table.setModel(new DefaultTableModel(5, 5));
+    JScrollPane jsp = new JScrollPane(table);
+    jsp.setPreferredSize(new Dimension(200, 200));
+    add(jsp, BorderLayout.CENTER);
+  }
+}
+```
 
 ### Creating the Frame
 Our frame object will be a standard JFrame subclass, with a main() method for testing purposes.
 
-``` public class MyFirstFrame extends JFrame {
+``` 
+public class MyFirstFrame extends JFrame {
   MyTextEditor editorPanel = new MyTextEditor(); 
   MyTree treePanel = new MyTree(); 
   MyGridOfButtons buttonGrid = new MyGridOfButtons(); 
