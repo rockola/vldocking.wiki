@@ -1,4 +1,4 @@
-1. Getting started
+1. [Getting started](Getting-Started)
 2. Customizing layout
 3. Events
 4. Workspaces
