@@ -1,25 +1,26 @@
 # Lesson 2 : Customizing the layout, display and docking behaviour
 This is the second part of the VLDocking Tutorial for Java Swing applications.
 
-In this second lesson, you will learn how to modifiy the contents and the behaviour of the containers of your dockable components.
+In this second lesson, you will learn how to modify the contents and the behaviour of the containers of your dockable components.
 
-Things to remember
-This lesson assumes you have read the two first parts of the tutorial and that you are now familiar with the concepts of :
+## Things to remember
+This lesson assumes you have read the two first parts of the tutorial and that you are now familiar with the concepts of:
 
-a Dockable.
-the DockingDesktop
-SingleDockableContainer and TabbedDockableContainer
-and how to layout your components into their desktop
+* a Dockable.
+* the DockingDesktop
+* SingleDockableContainer and TabbedDockableContainer
+  * and how to layout your components into their desktop
+
 If you don't feel enough confident about those concepts, please read again the previous lessons.
 
-The DockKey object
+### The DockKey object
 The DockKey object provides a unique key to identify a Dockable during the loading/saving process via its ~~dockName~~ key property.
 
 You have also learned from the previous lesson that the DockKey was the object used to customize the DockableContainer of a Dockable.
 
 Let's see how it works.
 
-Bound properties
+#### Bound properties
 If you have looked at the Javadoc of the DockKey class, you already know that a DockKey is a specialized class following the JavaBean pattern.
 
 You can access a set of properties like name, tooltip, isCloseEnabled and so on, with getters and setters.
@@ -72,12 +73,12 @@ And here is a screenshot of the result :
 
 http://vldocking.googlecode.com/svn/wiki/frame7.jpg
 
-Visual Properties and Threads
+### Visual Properties and Threads
 Changes are propagated dynamically, you can for example replace an icon by another to reflect a change in the component (a good example is to have an "updated" version of a document icon showing that the document has been updated and needs to be saved).
 
 Visual properties, unlike Behaviour properties, are thread-safe : they can be changed on any application thread.
 
-Behaviour properties
+### Behaviour properties
 The following boolean properties have and effect on the operations allowed (and managed) by the DockingDesktop.
 
 PropertyEffect isCloseEnabledThe dockable can be closed (removed from the desktop).
@@ -127,7 +128,7 @@ The following screenshot will show you the effects or this code, you can verify 
 
 http://vldocking.googlecode.com/svn/wiki/frame8.jpg
 
-Behaviour Properties and Threads
+### Behaviour Properties and Threads
 Changes are, as for visual properties, propagated dynamically.
 But, as they might affect the AWT hierarchy they should not be considered thread-safe :
 Once the DockingDesktop is realized (visible on screen),
@@ -135,7 +136,7 @@ you should restrict the change to the Event Dispatch Thread (the thread used
 by AWT/Swing to deliver UI events).
 
 
-Adjusting the size of the dockables
+## Adjusting the size of the dockables
 Until now, you have learned how to split or createTab dockables,
 but there wasn't any indication of their size requirements.
 
@@ -379,4 +380,4 @@ as they may affect the behaviour (or memory usage) of your application.
 
 
 
-Next : Lesson 3 - Listening to dockable changes
+Next : Lesson 3 - [Listening to Dockable changes](Events)
