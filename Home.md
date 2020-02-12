@@ -9,4 +9,4 @@
 9. [Toolbars](VLToolBar)
 10. [Compound dockables](Compound-Dockables)
 11. [Multi-desktop applications](Multi-desktop-Applications)
-12. [Anchors](Anchors)
+12. [Anchors](Anchored-Dockables)
