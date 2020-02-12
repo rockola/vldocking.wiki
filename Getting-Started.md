@@ -3,7 +3,11 @@
 In this first lesson, you will create your first Java Swing application using the VLDocking Framework.
 
 ## Application description
-The Swing application we are going to create is very simple, it will be composed of 4 dockables : * a Dockable for a text editor component. * a Dockable for a JTree component * a Dockable for a grid of buttons * and finally, a Dockable for a JTable
+The Swing application we are going to create is very simple, it will be composed of 4 dockables: 
+* a Dockable for a text editor component. 
+* a Dockable for a JTree component 
+* a Dockable for a grid of buttons 
+* and finally, a Dockable for a JTable
 
 This application being a kind of "Hello World", don't expect to get something useful from it (excepted your first knowledge of the framework).
 
