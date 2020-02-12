@@ -1,3 +1,5 @@
+These Wiki pages were copied from the [VLDocking wiki @ code.google.com](https://code.google.com/archive/p/vldocking/wikis). Unfortunately the formatting has mostly been lost.
+
 1. [Getting started](Getting-Started)
 2. [Customizing the layout](Customizing-the-Layout)
 3. [Events](Events)
