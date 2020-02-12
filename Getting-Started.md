@@ -120,4 +120,4 @@ Launching this application should give us something like that :
 
 This is the kind of frame layout a standard Swing application would have (although a little bit better, using JSplitPanes or JInternalFrames).
 
-Next : And now... docking !
+Next : And now... [docking](Getting-Started-with-Docking)!
