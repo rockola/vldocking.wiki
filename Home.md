@@ -1,0 +1,12 @@
+1. Getting started
+2. Customizing layout
+3. Events
+4. Workspaces
+5. Extending VLDocking
+6. Tips & Tricks
+7. Heavyweight components
+8. customizing the UI
+9. Toolbars
+10. Compound dockables
+11. Multi-desktop applications
+12. Anchors
